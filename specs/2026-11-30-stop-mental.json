@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-30-stop-mental",
+  "talk": "out/2026-11-30-stop-mental-talk.mp4",
+  "hook_style": "question",
+  "hook": "Ton stop, il est *où* ?",
+  "kicker": "Exécution",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Ton stop, il est dans la plateforme ou dans ta tête ? 👇 #trading #gestiondurisque #daytrading #psychologietrading",
+  "lines": [
+    {"text": "Ton stop, il est où ?", "display": "Ton stop, il est *où* ?", "scene": "cat"},
+    {"text": "Dans ta tête ? Alors tu n'en as pas.", "display": "Dans ta tête ? Alors tu *n'en as pas.*", "scene": "cat"},
+    {"text": "Le prix l'atteint, et tu attends encore un peu.", "display": "Le prix l'atteint… et tu *attends encore.*", "scene": "viz", "kit": "candles", "data": {"trend": "down", "mark": "Stop « mental »", "tone": "tilt"}},
+    {"text": "Pose-le dans la plateforme, avant d'entrer.", "display": "_Posé dans la plateforme, avant l'entrée._", "scene": "viz", "kit": "checklist", "data": {"items": [
+      {"text": "Stop dans la tête", "ok": false},
+      {"text": "Stop posé avant l'entrée", "ok": true},
+      {"text": "Il ne s'éloigne jamais", "ok": true}
+    ]}},
+    {"text": "Un stop posé ne négocie pas avec tes émotions.", "display": "Un stop posé _ne négocie pas._", "scene": "cat"}
+  ]
+}
