@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-01-deplacer-stop",
+  "talk": "out/2026-12-01-deplacer-stop-talk.mp4",
+  "hook_style": "chiffre",
+  "hook_number": "×3",
+  "hook": "Ta perte quand tu *recules ton stop*.",
+  "kicker": "Exécution",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Tu l'as déjà reculé, ton stop, « juste cette fois » ? 👇 #trading #gestiondurisque #daytrading #psychologietrading",
+  "lines": [
+    {"text": "Fois trois.", "display": "*×3*", "scene": "cat"},
+    {"text": "C'est ta perte quand tu recules ton stop.", "display": "Ta perte quand tu *recules ton stop*.", "scene": "cat"},
+    {"text": "Le prix approche, tu l'éloignes pour le laisser respirer.", "display": "Le prix approche… tu *l'éloignes*.", "scene": "viz", "kit": "candles", "data": {"trend": "down", "mark": "Stop reculé", "tone": "tilt"}},
+    {"text": "Même taille, stop trois fois plus loin : perte fois trois.", "display": "Même taille, stop 3× plus loin : *perte ×3*.", "scene": "viz", "kit": "bars", "data": {"items": [
+      {"label": "Stop prévu", "value": 1, "display": "−1R", "tone": "calm"},
+      {"label": "Stop ×2", "value": 2, "display": "−2R", "tone": "line"},
+      {"label": "Stop ×3", "value": 3, "display": "−3R", "tone": "tilt"}
+    ]}},
+    {"text": "Un stop se rapproche. Il ne s'éloigne jamais.", "display": "Un stop _se rapproche_. Il ne _s'éloigne jamais_.", "scene": "cat"}
+  ]
+}
