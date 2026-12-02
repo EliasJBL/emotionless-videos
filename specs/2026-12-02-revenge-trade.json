@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-02-revenge-trade",
+  "talk": "out/2026-12-02-revenge-trade-talk.mp4",
+  "hook_style": "contre",
+  "hook": "Ta pire perte n'est *pas la première*.",
+  "kicker": "Psychologie",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Après deux pertes, tu t'arrêtes ou tu veux te refaire ? 👇 #trading #psychologietrading #daytrading #revengetrading",
+  "lines": [
+    {
+      "text": "Ta pire perte n'est pas la première.",
+      "display": "Ta pire perte n'est *pas la première*.",
+      "scene": "cat"
+    },
+    {
+      "text": "C'est celle que tu prends pour te refaire.",
+      "display": "C'est celle que tu prends *pour te refaire*.",
+      "scene": "cat"
+    },
+    {
+      "text": "Deux pertes. Taille doublée, setup bâclé.",
+      "display": "2 pertes. *Taille doublée*, setup bâclé.",
+      "scene": "viz",
+      "kit": "candles",
+      "data": {
+        "trend": "down",
+        "mark": "Revenge trade",
+        "tone": "tilt"
+      }
+    },
+    {
+      "text": "Moins un, moins un… puis moins deux d'un coup.",
+      "display": "−1R, −1R… puis *−2R d'un coup*.",
+      "scene": "viz",
+      "kit": "bars",
+      "data": {
+        "items": [
+          {
+            "label": "Perte 1",
+            "value": 1,
+            "display": "−1R",
+            "tone": "line"
+          },
+          {
+            "label": "Perte 2",
+            "value": 1,
+            "display": "−1R",
+            "tone": "line"
+          },
+          {
+            "label": "Taille ×2",
+            "value": 2,
+            "display": "−2R",
+            "tone": "tilt"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Deux pertes, tu coupes. La journée est finie.",
+      "display": "Deux pertes, _tu coupes_. La journée est _finie_.",
+      "scene": "cat"
+    }
+  ]
+}
