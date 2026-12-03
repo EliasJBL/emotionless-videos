@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-03-fomo",
+  "talk": "out/2026-12-03-fomo-talk.mp4",
+  "hook_style": "pov",
+  "hook": "POV : la bougie *part sans toi*.",
+  "kicker": "Psychologie",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Tu cours après les bougies ou tu attends ton setup ? 👇 #trading #psychologietrading #fomo #daytrading",
+  "lines": [
+    {"text": "POV : la bougie part sans toi.", "display": "POV : la bougie *part sans toi*.", "scene": "cat"},
+    {"text": "Et tu cliques quand même, tout en haut.", "display": "Et tu cliques *quand même*, tout en haut.", "scene": "cat"},
+    {"text": "Ce n'est pas une opportunité. C'est une entrée tardive.", "display": "Pas une opportunité : une *entrée tardive*.", "scene": "viz", "kit": "candles", "data": {"trend": "up", "mark": "Entrée tardive", "tone": "tilt"}},
+    {"text": "Stop trop loin, risque gonflé, aucun plan.", "display": "Stop trop loin, *risque gonflé*, aucun plan.", "scene": "viz", "kit": "checklist", "data": {"items": [
+      {"text": "Stop trop loin", "ok": false},
+      {"text": "Risque gonflé", "ok": false},
+      {"text": "Aucun plan", "ok": false}
+    ]}},
+    {"text": "Laisse partir. Le marché te redonnera une occasion.", "display": "_Laisse partir._ Le marché te _redonnera une occasion_.", "scene": "cat"}
+  ]
+}
