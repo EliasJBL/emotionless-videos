@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-euphorie",
+  "talk": "out/2026-12-04-euphorie-talk.mp4",
+  "hook_style": "question",
+  "hook": "Tu fais quoi *après* un gros gain ?",
+  "kicker": "Psychologie",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Après un gros gain, tu continues ou tu fermes ? 👇 #trading #psychologietrading #daytrading #trader",
+  "lines": [
+    {"text": "Tu fais quoi après un gros gain ?", "display": "Tu fais quoi *après* un gros gain ?", "scene": "cat"},
+    {"text": "Tu doubles ta taille. Tu te sens intouchable.", "display": "Tu *doubles ta taille*. Tu te sens intouchable.", "scene": "viz", "kit": "counter", "data": {"label": "Taille de position", "value": "×2", "tone": "tilt", "sub": "« Je suis chaud »"}},
+    {"text": "Et tu prends des setups moyens que tu aurais refusés hier.", "display": "Et tu prends des *setups moyens* refusés hier.", "scene": "viz", "kit": "candles", "data": {"trend": "down", "mark": "Setup moyen", "tone": "tilt"}},
+    {"text": "Le danger, ce n'est pas la perte. C'est l'euphorie.", "display": "Le danger, ce n'est pas la perte. C'est *l'euphorie*.", "scene": "cat"},
+    {"text": "Objectif du jour atteint ? Tu fermes la plateforme.", "display": "Objectif atteint ? _Tu fermes la plateforme._", "scene": "cat"}
+  ]
+}
