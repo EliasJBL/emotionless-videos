@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-07-ennui",
+  "talk": "out/2026-12-07-ennui-talk.mp4",
+  "hook_style": "chiffre",
+  "hook_number": "−3 %",
+  "hook": "Le prix de *3 trades d'ennui*, au pire.",
+  "kicker": "Psychologie",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Tu as déjà ouvert un trade juste parce que tu t'ennuyais ? 👇 #trading #psychologietrading #daytrading #trader",
+  "lines": [
+    {"text": "Moins trois pour cent.", "display": "*−3 %*", "scene": "cat"},
+    {"text": "Trois trades d'ennui, un pour cent de risque chacun, trois stops touchés.", "display": "3 trades d'ennui × *1 %* de risque = *−3 %*.", "scene": "cat"},
+    {"text": "Deux heures que rien ne bouge. Tu cliques pour t'occuper.", "display": "2 h que rien ne bouge… tu *cliques pour t'occuper*.", "scene": "viz", "kit": "candles", "data": {"trend": "range", "mark": "Rien ne bouge", "tone": "line"}},
+    {"text": "L'ennui n'est pas un setup.", "display": "L'ennui n'est *pas un setup*.", "scene": "viz", "kit": "checklist", "data": {"items": [
+      {"text": "Setup de ton plan", "ok": true},
+      {"text": "Je m'ennuie", "ok": false},
+      {"text": "Ça bouge enfin", "ok": false}
+    ]}},
+    {"text": "Pas de setup, pas de trade. Attendre, c'est le job.", "display": "_Pas de setup, pas de trade._ Attendre, c'est le job.", "scene": "cat"}
+  ]
+}
