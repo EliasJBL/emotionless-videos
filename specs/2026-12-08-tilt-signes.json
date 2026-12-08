@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-08-tilt-signes",
+  "talk": "out/2026-12-08-tilt-signes-talk.mp4",
+  "hook_style": "contre",
+  "hook": "Le tilt, tu *ne le sens pas* venir.",
+  "kicker": "Psychologie",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Ton premier signe de tilt à toi, c'est lequel ? 👇 #trading #psychologietrading #daytrading #trader",
+  "lines": [
+    {"text": "Le tilt, tu ne le sens pas venir.", "display": "Le tilt, tu *ne le sens pas* venir.", "scene": "cat"},
+    {"text": "Tu le vois dans tes gestes.", "display": "Tu le _vois dans tes gestes_.", "scene": "cat"},
+    {"text": "Tu cliques plus vite, tu fixes ton compte, tu changes d'actif.", "display": "Tu *cliques plus vite*, tu fixes ton P&L, tu changes d'actif.", "scene": "viz", "kit": "checklist", "data": {"items": [
+      {"text": "Tu cliques plus vite", "ok": false},
+      {"text": "P&L toutes les 30 s", "ok": false},
+      {"text": "Tu changes d'actif", "ok": false}
+    ]}},
+    {"text": "Deux signes sur trois ? C'est le tilt.", "display": "*2 signes* sur 3 ? C'est le tilt.", "scene": "viz", "kit": "counter", "data": {"label": "Signes repérés", "value": "2", "tone": "tilt", "sub": "= tu es en tilt"}},
+    {"text": "Deux signes, tu te lèves. L'écran peut attendre.", "display": "_Deux signes, tu te lèves._ L'écran peut attendre.", "scene": "cat"}
+  ]
+}
