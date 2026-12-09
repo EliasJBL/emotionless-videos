@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-09-journal-pourquoi",
+  "talk": "out/2026-12-09-journal-pourquoi-talk.mp4",
+  "hook_style": "pov",
+  "hook": "POV : la *même erreur*. Encore.",
+  "kicker": "Revue",
+  "cta": "Ton journal de trading : _lien en bio._",
+  "caption": "Tu tiens un journal de trading, ou tu comptes sur ta mémoire ? 👇 #trading #journaldetrading #psychologietrading #daytrading",
+  "lines": [
+    {
+      "text": "POV : la même erreur. Encore.",
+      "display": "POV : la *même erreur*. Encore.",
+      "scene": "cat"
+    },
+    {
+      "text": "Tu ne notes rien, donc tu ne vois rien.",
+      "display": "Tu *ne notes rien*, donc tu ne vois rien.",
+      "scene": "cat"
+    },
+    {
+      "text": "Chaque trade : setup, émotion, plan suivi ou pas.",
+      "display": "Chaque trade : _setup, émotion, plan suivi ?_",
+      "scene": "viz",
+      "kit": "checklist",
+      "data": {
+        "items": [
+          {
+            "text": "Setup",
+            "ok": true
+          },
+          {
+            "text": "Émotion",
+            "ok": true
+          },
+          {
+            "text": "Plan suivi ou pas",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "En une semaine, tes schémas sautent aux yeux.",
+      "display": "En une semaine, tes _schémas sautent aux yeux_.",
+      "scene": "viz",
+      "kit": "compare",
+      "data": {
+        "left": {
+          "label": "Sans journal",
+          "value": "0 note",
+          "tone": "tilt",
+          "sub": "même erreur"
+        },
+        "right": {
+          "label": "Avec journal",
+          "value": "3 notes",
+          "tone": "calm",
+          "sub": "schéma visible"
+        }
+      }
+    },
+    {
+      "text": "Tu ne corriges que ce que tu vois. Alors note.",
+      "display": "Tu ne corriges que _ce que tu vois_. Alors note.",
+      "scene": "cat"
+    }
+  ]
+}
