@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-10-revue-hebdo",
+  "talk": "out/2026-12-10-revue-hebdo-talk.mp4",
+  "hook_style": "question",
+  "hook": "Tu *relis* tes trades, ou tu les oublies ?",
+  "kicker": "Revue",
+  "cta": "Suis le compte pour le _prochain tip._",
+  "caption": "Tu fais une revue de tes trades chaque semaine, ou jamais ? 👇 #trading #psychologietrading #journaldetrading #daytrading",
+  "lines": [
+    {
+      "text": "Tu relis tes trades, ou tu les oublies ?",
+      "display": "Tu *relis* tes trades, ou tu les oublies ?",
+      "scene": "cat"
+    },
+    {
+      "text": "Quinze minutes le dimanche. C'est tout.",
+      "display": "_15 minutes_ le dimanche. C'est tout.",
+      "scene": "viz",
+      "kit": "counter",
+      "data": {
+        "label": "Revue du dimanche",
+        "value": "15 min",
+        "tone": "calm",
+        "sub": "une fois par semaine"
+      }
+    },
+    {
+      "text": "Tes trois meilleurs trades. Tes trois pires.",
+      "display": "Tes _3 meilleurs_ trades. Tes *3 pires*.",
+      "scene": "viz",
+      "kit": "checklist",
+      "data": {
+        "items": [
+          {
+            "text": "3 meilleurs trades",
+            "ok": true
+          },
+          {
+            "text": "3 pires trades",
+            "ok": true
+          },
+          {
+            "text": "1 règle à améliorer",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "Et une seule règle à améliorer. Pas dix.",
+      "display": "Et _une seule règle_ à améliorer. Pas dix.",
+      "scene": "viz",
+      "kit": "compare",
+      "data": {
+        "left": {
+          "label": "Tout changer",
+          "value": "10",
+          "tone": "tilt",
+          "sub": "règles, aucune tenue"
+        },
+        "right": {
+          "label": "Revue",
+          "value": "1",
+          "tone": "calm",
+          "sub": "règle tenue 7 jours"
+        }
+      }
+    },
+    {
+      "text": "Une règle par semaine, tenue. C'est ça, progresser.",
+      "display": "Une règle par semaine, _tenue_. C'est ça, progresser.",
+      "scene": "cat"
+    }
+  ]
+}
