@@ -1,0 +1,283 @@
+{
+  "serie": "Le carnet",
+  "note": "Fiction. Aucun signal, aucune promesse de gain, aucune mention d'Emotionless sans champ cta. JBL passe valide à true pour autoriser la publication.",
+  "personnage": "Lui : 26 ans, trader amateur, on ne voit jamais son visage. Elle : sa compagne, jamais caricaturée ; elle part parce qu'il lui a menti et s'est isolé.",
+  "episodes": [
+    {
+      "numero": 1,
+      "phase": "rupture",
+      "titre": "Elle a trouvé le relevé",
+      "accroche_premiere_image": "Un téléphone posé sur une table de cuisine, l'appli bancaire ouverte, une main de femme le fait glisser vers lui. Texte : « Elle a trouvé le relevé avant que je lui dise. »",
+      "plans": [
+        {
+          "duree_s": 5,
+          "prompt_video": "Night, kitchen table, a smartphone with a banking app glowing red, a woman's hand slowly slides it across the table. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Elle a trouvé le relevé avant que je lui dise."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "Close-up of the same phone screen out of focus, red glow, a man's hand hesitating above it. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "−4 200 €. Notre épargne pour l'appart."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "2 a.m., a dark bedroom corner, a man's hands on a keyboard, three monitors with red candlestick charts reflecting on the desk. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Ça faisait trois mois que je tradais la nuit."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "Empty side of a bed in the dark, the sheets untouched, light from a screen in the next room. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Je lui disais que je bossais sur un projet."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "Hallway at night, a woman's legs and a suitcase being rolled toward the front door, keys on a small table. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Elle n'a pas crié."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "A front door closing slowly, the hallway light turning off. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Elle a juste dit : « Tu m'as menti. »"
+        },
+        {
+          "duree_s": 4,
+          "prompt_video": "Black screen with a faint red reflection fading out. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Partie 2 : ce que j'ai fait juste après. C'était pire."
+        }
+      ],
+      "voix_off": null,
+      "voix": null,
+      "musique": "Piano lent et grave, libre de droits, montée légère sur les deux derniers plans.",
+      "legende": "Partie 1. Elle avait raison. #storytime #trading #trader #psychologietrading",
+      "duree_s": 36,
+      "cta": null,
+      "valide": false,
+      "publie": false
+    },
+    {
+      "numero": 2,
+      "phase": "rupture",
+      "titre": "La nuit où j'ai voulu tout récupérer",
+      "accroche_premiere_image": "Un écran de trading rouge à 4h du matin, une tasse de café renversée. Texte : « Le lendemain, j'ai voulu tout récupérer en une nuit. »",
+      "plans": [
+        {
+          "duree_s": 5,
+          "prompt_video": "4 a.m., a trading desk with red candlestick charts, a knocked-over coffee mug, a man's trembling hand on the mouse. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Le lendemain, j'ai voulu tout récupérer en une nuit."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "Fast cuts of a mouse clicking, a keyboard, a chart moving down quickly. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "J'ai doublé ma taille de position."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "Same desk, more empty mugs, the window still dark outside. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Puis je l'ai triplée."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "A phone vibrating face down on the desk, ignored. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "« Je rattrape juste ce que j'ai perdu. »"
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "Close-up of a hand closing a laptop slowly, red light disappearing, dawn starting in the window. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "À 4h du matin, il me restait 312 €."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "The phone turned face up, an unread message notification glowing (no readable text). No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Son dernier message : « Prends soin de toi. »"
+        },
+        {
+          "duree_s": 4,
+          "prompt_video": "Black screen. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Partie 3 : le jour où j'ai fermé l'ordinateur."
+        }
+      ],
+      "voix_off": null,
+      "voix": null,
+      "musique": "Pulsation sourde qui accélère, coupée net sur le plan de l'ordinateur qui se ferme.",
+      "legende": "Partie 2. Le revenge trading, je pensais que ça n'arrivait qu'aux autres. #storytime #trading #revengetrading #trader",
+      "duree_s": 36,
+      "cta": null,
+      "valide": false,
+      "publie": false
+    },
+    {
+      "numero": 3,
+      "phase": "rupture",
+      "titre": "Le carnet",
+      "accroche_premiere_image": "Deux écrans posés près d'une porte avec une étiquette « à vendre ». Texte : « J'ai vendu deux écrans pour payer le loyer. »",
+      "plans": [
+        {
+          "duree_s": 5,
+          "prompt_video": "Two computer monitors leaning against a wall near a front door, a blank sale tag on them. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "J'ai vendu deux écrans pour payer le loyer."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "A man walking alone in an empty street at dawn, seen from behind, hood up, light rain. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Trois semaines sans toucher un graphique."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "A desk with only one monitor turned off, a plant, morning light. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Je me suis demandé une seule chose : comment j'en étais arrivé là."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "Overhead shot, a hand opening a blank paper notebook next to a printed bank statement. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Alors j'ai ouvert un carnet vide."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "Close-up of a pen writing lines in a notebook, columns, many pages turning. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Et j'ai recopié tous mes trades. Un par un."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "The pen stops, the hand rests on the notebook, slow push-in. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Le problème, ce n'était pas le marché."
+        },
+        {
+          "duree_s": 4,
+          "prompt_video": "Black screen. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Partie 4 : ce que le carnet m'a montré."
+        }
+      ],
+      "voix_off": null,
+      "voix": null,
+      "musique": "Piano calme, une note qui revient, plus lumineuse à la fin.",
+      "legende": "Partie 3. Le jour où j'ai arrêté de chercher un coupable. #storytime #trading #journaldetrading #trader",
+      "duree_s": 37,
+      "cta": null,
+      "valide": false,
+      "publie": false
+    },
+    {
+      "numero": 4,
+      "phase": "grind",
+      "titre": "Ce que le carnet m'a montré",
+      "accroche_premiere_image": "Gros plan sur une page de carnet couverte de colonnes, un stylo qui entoure une ligne. Texte : « 143 trades recopiés. Une seule ligne expliquait presque tout. »",
+      "plans": [
+        {
+          "duree_s": 6,
+          "prompt_video": "Close-up of a notebook page full of handwritten columns, a pen circling one line. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "143 trades recopiés."
+        },
+        {
+          "duree_s": 7,
+          "prompt_video": "Hands highlighting several lines in the notebook with an orange marker. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "3 100 € de pertes sur 4 200…"
+        },
+        {
+          "duree_s": 7,
+          "prompt_video": "A kitchen timer next to the notebook, the hand setting it. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "…venaient de trades ouverts moins de 20 minutes après une perte."
+        },
+        {
+          "duree_s": 8,
+          "prompt_video": "A hand writing a single rule in large letters on a sticky note and sticking it on a monitor frame. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Règle n°1 : deux pertes dans la journée, j'arrête."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "The monitor turned off at night, the sticky note visible, a calm room. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Partie 5 : combien je risque, vraiment."
+        }
+      ],
+      "voix_off": "J'ai recopié cent quarante-trois trades. Et en les relisant, une chose m'a sauté aux yeux. Sur mes quatre mille deux cents euros de pertes, trois mille cent venaient de trades ouverts moins de vingt minutes après une perte. Je ne tradais pas le marché. Je tradais ma colère. Alors j'ai écrit une seule règle, sur un post-it, collé sur l'écran : deux pertes dans la journée, j'arrête. Pas de négociation.",
+      "voix": "Voix masculine posée, ton de confidence, débit lent (à choisir dans creative_list_voices, à garder pour toute la phase grind).",
+      "musique": "Nappe douce, très basse sous la voix.",
+      "legende": "Partie 4. Je ne tradais pas le marché. Je tradais ma colère. #storytime #trading #revengetrading #journaldetrading",
+      "duree_s": 34,
+      "cta": null,
+      "valide": false,
+      "publie": false
+    },
+    {
+      "numero": 5,
+      "phase": "grind",
+      "titre": "Combien je risque, vraiment",
+      "accroche_premiere_image": "Une calculatrice et un carnet, un chiffre entouré. Texte : « Je risquais 300 € par trade. Sur un compte de 6 000. »",
+      "plans": [
+        {
+          "duree_s": 6,
+          "prompt_video": "A calculator and an open notebook on a wooden desk, a pen tapping the page. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Je risquais 300 € par trade. Sur 6 000."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "Slow pan across the notebook, numbers crossed out. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "5 % du compte à chaque clic."
+        },
+        {
+          "duree_s": 7,
+          "prompt_video": "A hand counting a few banknotes and putting them in an envelope labelled with a blank sticker. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Je recommence avec 500 €."
+        },
+        {
+          "duree_s": 7,
+          "prompt_video": "Close-up of the notebook, a new line written carefully. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Et 5 € de risque par trade. 1 %."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "Night desk, one monitor on with a calm chart, the sticky note from before on the frame. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Partie 6 : mon premier mois."
+        }
+      ],
+      "voix_off": "Je risquais trois cents euros par trade, sur un compte de six mille. Cinq pour cent à chaque clic. Avec ça, dix pertes de suite, et il te manque près de la moitié du compte. Alors j'ai recommencé petit. Cinq cents euros. Et cinq euros de risque maximum par trade, un pour cent. Ça paraît ridicule. C'est exactement le but : une perte ne doit plus jamais me faire mal.",
+      "voix": "Même voix que l'épisode 4.",
+      "musique": "Même nappe que l'épisode 4.",
+      "legende": "Partie 5. Une perte ne doit plus jamais faire mal. #storytime #trading #gestiondurisque #trader",
+      "duree_s": 32,
+      "cta": null,
+      "valide": false,
+      "publie": false
+    },
+    {
+      "numero": 6,
+      "phase": "grind",
+      "titre": "Mon premier mois",
+      "accroche_premiere_image": "Un carnet ouvert, une ligne en bas de page soulignée deux fois. Texte : « Premier mois : +23 €. »",
+      "plans": [
+        {
+          "duree_s": 6,
+          "prompt_video": "An open notebook, the last line underlined twice, morning light. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Premier mois : +23 €."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "A wall calendar with each day of the month crossed off neatly. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Ridicule ?"
+        },
+        {
+          "duree_s": 7,
+          "prompt_video": "Hands closing the notebook and placing it on a stack of two other notebooks. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "C'est le premier mois de ma vie où j'ai respecté mon plan 20 jours sur 20."
+        },
+        {
+          "duree_s": 6,
+          "prompt_video": "A man's silhouette at a window at night, phone in hand, screen glowing (no readable text). No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Et puis un soir, j'ai reçu un message."
+        },
+        {
+          "duree_s": 5,
+          "prompt_video": "Black screen. No visible faces, no text or numbers generated in the image, cinematic, shallow depth of field, vertical 9:16, muted cold tones.",
+          "texte_ecran": "Partie 7 : je l'ai recroisée."
+        }
+      ],
+      "voix_off": "Premier mois : plus vingt-trois euros. Ça ne paie même pas un resto. Mais c'est le premier mois de ma vie où j'ai respecté mon plan vingt jours sur vingt. Zéro trade de vengeance. Zéro stop déplacé. Pour la première fois, mes résultats dépendaient de mes règles, pas de mon humeur. Et puis un soir, j'ai reçu un message.",
+      "voix": "Même voix que l'épisode 4.",
+      "musique": "Même nappe, une note plus lumineuse à la fin.",
+      "legende": "Partie 6. +23 €. Le mois dont je suis le plus fier. #storytime #trading #discipline #trader",
+      "duree_s": 30,
+      "cta": null,
+      "valide": false,
+      "publie": false
+    }
+  ]
+}
