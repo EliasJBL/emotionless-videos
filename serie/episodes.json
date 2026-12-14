@@ -52,7 +52,16 @@
       "duree_s": 36,
       "cta": null,
       "valide": true,
-      "publie": false
+      "publie": true,
+      "production": {
+        "date": "2026-12-14",
+        "buffer_post_id": "6b20581157d19cfb1656e7e1",
+        "programme_pour": "2026-12-15T18:30:00+01:00",
+        "video": "docs/videos/2026-12-14-serie-ep01.mp4",
+        "modele_video": "ltx-v2-fast (16:9 recadré 9:16)",
+        "musique": "eleven_music_v2_5",
+        "flow_elevenlabs": "Nv3ZxJiR9NE6eR3aKnjG"
+      }
     },
     {
       "numero": 2,
